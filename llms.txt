@@ -2,7 +2,7 @@
 
 > Custom electronics design: schematics, high-speed PCB layout in Altium Designer, production files, design review and consulting. 20+ years of experience.
 
-OS Design Studio & NEU Electronics. Works with startups and large companies.
+O3HW. Works with startups and large companies.
 
 ## Services
 - Full-cycle electronic device development
