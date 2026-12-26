@@ -1,0 +1,98 @@
+# Oleg Serbinov
+
+> Custom electronics design: schematics, high-speed PCB layout in Altium Designer, production files, design review and consulting. 20+ years of experience.
+
+OS Design Studio & NEU Electronics. Works with startups and large companies.
+
+## Services
+- Full-cycle electronic device development
+- PCB and schematic design review
+- Electronics engineering consultation
+
+## Skills
+- Electronics design
+- Hardware development
+- PCB layout
+- PCB design
+- Schematic design
+- Altium Designer
+- High-speed PCB design
+- Design review
+- Embedded systems
+- FPGA boards
+- IoT devices
+- Wireless modules
+- LTE, 5G and GNSS modules
+- NVIDIA Jetson carrier boards
+- Ethernet switches
+- STM32
+- ESP32
+- Design for manufacturing
+- Prototype bring-up
+- Gerber and BOM production files
+
+## Typical requests
+- electronics design engineer
+- electronics design services
+- custom electronics design
+- custom electronics development
+- electronic product development
+- hardware design engineer
+- hardware design services
+- hardware development for startups
+- freelance hardware engineer
+- electronics design consultant
+- PCB layout engineer
+- PCB design services
+- PCB design engineer
+- freelance PCB designer
+- custom PCB design
+- schematic and PCB design
+- high-speed PCB design
+- high-speed PCB layout
+- multilayer PCB design
+- Altium Designer engineer
+- Altium Designer freelancer
+- PCB design review
+- schematic review service
+- hardware design consulting
+- design for manufacturing review
+- Gerber and BOM preparation
+- prototype bring-up support
+- from idea to production electronics
+- embedded hardware design
+- IoT hardware design
+- IoT device development
+- wireless module design
+- LTE and 5G module design
+- GNSS hardware design
+- FPGA board design
+- Intel Cyclone FPGA board
+- NVIDIA Jetson carrier board design
+- PCIe card design
+- Ethernet switch design
+- STM32 hardware design
+- ESP32 PCB design
+- Zigbee sensor design
+- camera board design
+- single board computer design
+- hire a PCB designer
+- outsource electronics design
+- schematic and PCB layout
+- Gerber files and BOM
+- manufacturing files for PCB
+- custom PCB design for startups
+- electronics prototype design
+- from idea to product electronics
+- prototype to production
+- turning a prototype into a custom board
+- Arduino prototype to custom PCB
+- Raspberry Pi prototype to custom board
+- ESP32 PCB design service
+- STM32 PCB design service
+- DFM review
+
+## Contact
+- Website: https://serbinov.github.io/
+- Email: serbinovoleg@gmail.com
+- Telegram: @Oleg_pcb
