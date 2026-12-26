@@ -24,7 +24,7 @@ form.addEventListener('submit', async (event) => {
 });
 
 // Analytics only on the published site, so local previews are not counted
-if (location.hostname === 'serbinov.github.io') {
+if (['o3hw.com', 'www.o3hw.com'].includes(location.hostname)) {
   const tag = document.createElement('script');
   tag.async = true;
   tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-LQ5M96VYTC';

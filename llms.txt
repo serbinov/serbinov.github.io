@@ -93,6 +93,6 @@ OS Design Studio & NEU Electronics. Works with startups and large companies.
 - DFM review
 
 ## Contact
-- Website: https://serbinov.github.io/
+- Website: https://o3hw.com/
 - Email: serbinovoleg@gmail.com
 - Telegram: @Oleg_pcb
