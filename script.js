@@ -18,7 +18,7 @@ form.addEventListener('submit', async (event) => {
     status.textContent = 'Message sent';
   } catch {
     status.className = 'error';
-    status.textContent = 'Message not sent. Write to serbinovoleg@gmail.com';
+    status.textContent = 'Message not sent. Write to info@o3hw.com';
   }
   button.disabled = false;
 });
